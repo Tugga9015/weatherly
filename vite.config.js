@@ -12,7 +12,7 @@ export default defineConfig({
       registerType: "autoUpdate",
 
       manifest: {
-        name: "Weatherly - Your Weather, Your World",
+        name: "Weatherly",
         short_name: "Weatherly",
         description:
           "A modern weather application that keeps you connected to your world.",
