@@ -1,21 +1,93 @@
-<<<<<<< HEAD
-# React + Vite
+# Weatherly 
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Your weather, your world.**
 
-Currently, two official plugins are available:
+Weatherly is a modern weather application built with React, designed to make checking weather conditions and exploring forecasts simple and enjoyable.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+I built it with a focus on combining useful weather information with an atmospheric interface. It features dynamic weather backgrounds, glassmorphism UI, interactive maps and a responsive design that works across different devices.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Current Weather:** View current weather conditions and essential weather details.
+- **Hourly Forecast:** Explore upcoming weather throughout the day.
+- **7-Day Forecast:** Check weather predictions for the coming week.
+- **Location Search:** Find locations and view their weather information.
+- **Automatic Location:** Get local weather information using device location.
+- **Interactive Weather Map:** Explore weather information on an interactive map.
+- **Saved Locations:** Save and manage your preferred locations.
+- **Temperature Units:** Switch between Celsius and Fahrenheit.
+- **Dynamic Backgrounds:** Backgrounds adapt to weather conditions and day/night.
+- **Appearance Settings:** Choose automatic, atmospheric or manual themes.
+- **Responsive Design:** Optimized for desktop, tablet and mobile devices.
 
-## Expanding the ESLint configuration
+## Built With
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# weatherly
-An atmospheric, responsive weather experience with real-time conditions, forecasts, interactive maps, and saved locations.
->>>>>>> a3355bce8527c72bcb1ce8615b390179a0217bb7
+- React
+- JavaScript
+- Vite
+- Tailwind CSS
+- React Router
+- Lucide React
+- Leaflet & React Leaflet
+- Open-Meteo API
+- OpenStreetMap
+
+## Getting Started
+
+To run Weatherly locally:
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/Tugga9015/weatherly.git
+```
+
+**2. Navigate to the project**
+
+```bash
+cd weatherly
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start the development server**
+
+```bash
+npm run dev
+```
+
+**5. Build for production**
+
+```bash
+npm run build
+```
+
+## Weather Data
+
+Weatherly uses the [Open-Meteo API](https://open-meteo.com/) for weather forecasts and location data through its Geocoding API.
+
+Map functionality is powered by Leaflet and OpenStreetMap.
+
+## What's Next?
+
+Weatherly is still under development. I'm currently working towards:
+
+- Progressive Web App (PWA) support.
+- An installable app experience.
+- Offline access to previously loaded weather information.
+- Improved weather alerts and notifications.
+- Further performance and usability improvements.
+
+## About
+
+Weatherly is one of my frontend development projects, built to improve my practical experience with React, API integration, location-based functionality and modern interface development.
+
+I'm continuously learning, building and improving it.
+
+---
+
+**Weatherly — Your weather, your world.**
