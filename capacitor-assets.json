@@ -1,0 +1,9 @@
+﻿{
+  "images": {
+    "android": {
+      "foreground": "assets/icon-foreground.png",
+      "background": "assets/icon-background.png",
+      "monochrome": "assets/icon-only.png"
+    }
+  }
+}
