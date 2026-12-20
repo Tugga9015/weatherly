@@ -1,86 +1,83 @@
 # Weatherly
 
-\<p align="center">   \<strong>Your Weather, Your World.\</strong>   \<br />   A smarter, more atmospheric way to experience the weather. \</p>
+**Your Weather, Your World.**
 
-\<p align="center">   \<a href="[https://weatherly-pi-ten.vercel.app/](https://weatherly-pi-ten.vercel.app/)">Live Application\</a>   \&nbsp;•\&nbsp;   \<a href="[https://github.com/Tugga9015/weatherly](https://github.com/Tugga9015/weatherly)">GitHub Repository\</a> \</p>
+A smarter, more atmospheric way to experience the weather.
+
+[**Live Application**](https://weatherly-pi-ten.vercel.app/) · [**GitHub Repository**](https://github.com/Tugga9015/weatherly)
 
 ---
 
 ## Overview
 
-Weatherly is a modern weather application that brings together accurate weather information, intelligent location support, interactive maps, and an immersive visual experience.
+Weatherly is a modern weather application that brings together live weather information, intelligent location support, detailed forecasts, interactive maps, and an immersive visual experience.
 
-Designed around the idea that weather applications should be as engaging as they are informative, Weatherly features a dynamic interface that adapts to changing weather conditions and the time of day.
+Its dynamic interface adapts to changing weather conditions and the time of day, creating a more engaging way to explore the weather.
 
-From checking current conditions to exploring upcoming forecasts and discovering weather across different locations, Weatherly provides a seamless experience across devices.
-
-## Experience the Weather
+## Features
 
 ### Live Weather Information
 
-Stay informed with essential weather conditions and environmental data, including:
+Get essential weather conditions and environmental information, including:
 
-- Current temperature and weather conditions.
-- Feels-like temperature.
-- Humidity and wind conditions.
-- Atmospheric pressure and visibility.
-- UV index and precipitation probability.
-- Sunrise and sunset information.
-- Available air-quality information.
+- Current temperature and weather conditions
+- Feels-like temperature
+- Humidity and wind conditions
+- Atmospheric pressure and visibility
+- UV index and precipitation probability
+- Sunrise and sunset information
+- Available air-quality information
 
 ### Forecasts
 
 Plan ahead with detailed weather predictions:
 
-- Hourly weather forecasts.
-- Seven-day weather forecasts.
-- Daily temperature variations.
-- Precipitation information and weather trends.
+- Hourly weather forecasts
+- Seven-day weather forecasts
+- Daily temperature variations
+- Precipitation information and weather trends
 
 ### Location Intelligence
 
-Explore weather wherever you are:
+Explore weather conditions wherever you are:
 
-- Automatic device-based location detection.
-- Location search and discovery.
-- Support for cities, towns, villages, and smaller settlements.
-- Save and manage favourite locations.
+- Automatic device-based location detection
+- Location search and discovery
+- Support for cities, towns, villages, and smaller settlements
+- Save and manage favourite locations
 
 ### Interactive Weather Maps
 
 Explore geographical weather information through an interactive mapping experience powered by Leaflet and OpenStreetMap.
 
-### A Dynamic Visual Experience
+### Dynamic Visual Experience
 
-Weatherly's interface is designed to feel alive:
+Weatherly features an atmospheric interface designed to respond to the environment:
 
-- Weather-responsive backgrounds.
-- Day and night visual transitions.
-- Modern glassmorphism components.
-- Atmospheric cards and navigation.
-- Responsive layouts across different screen sizes.
-- Customizable appearance and temperature preferences.
+- Weather-responsive backgrounds
+- Day and night visual transitions
+- Modern glassmorphism components
+- Interactive weather cards
+- Glass-style navigation
+- Responsive layouts across different screen sizes
 
-## Application Experience
+### Cross-Platform Experience
 
-Weatherly is designed to work across multiple platforms.
+Weatherly is designed to work across multiple platforms:
 
-| Platform            | Availability                                  |
-| ------------------- | --------------------------------------------- |
-| Web                 | Live on Vercel                                |
+| Platform | Availability |
+|---|---|
+| Web | Live on Vercel |
 | Progressive Web App | Installable on supported devices and browsers |
-| Android             | Installable APK build available               |
+| Android | Installable APK build available |
 
 The Android application is packaged with Capacitor, while GitHub Actions automates the APK build process.
 
-The current automated APK is a debug build for testing and personal installation, rather than a production-signed Play Store release.
+The current automated APK is a debug build for testing and personal installation, not a production-signed Play Store release.
 
-## Technology
-
-Weatherly is powered by a modern frontend technology stack.
+## Technology Stack
 
 **Frontend**
-
 - React
 - JavaScript
 - Vite
@@ -88,25 +85,22 @@ Weatherly is powered by a modern frontend technology stack.
 - React Router
 - Lucide React
 
-**Weather & Location**
-
+**Weather and Location**
 - Open-Meteo API
 - Open-Meteo Geocoding API
 
 **Mapping**
-
 - Leaflet
 - React Leaflet
 - OpenStreetMap
 
-**Application & Deployment**
-
+**Application and Deployment**
 - Progressive Web App
 - Capacitor
 - GitHub Actions
 - Vercel
 
-## Performance & Accessibility
+## Performance and Accessibility
 
 Weatherly incorporates application-shell caching and supported weather-response caching to improve the experience when connectivity is interrupted.
 
@@ -116,7 +110,9 @@ The interface is responsive and designed to provide a consistent experience acro
 
 ## Live Application
 
-\<p align="center">   \<strong>Explore Weatherly\</strong>   \<br />   \<a href="[https://weatherly-pi-ten.vercel.app/](https://weatherly-pi-ten.vercel.app/)">     [https://weatherly-pi-ten.vercel.app/](https://weatherly-pi-ten.vercel.app/)   \</a> \</p>
+Experience Weatherly:
+
+[https://weatherly-pi-ten.vercel.app/](https://weatherly-pi-ten.vercel.app/)
 
 ## Acknowledgements
 
@@ -130,10 +126,6 @@ Weatherly is made possible by the services and open-source technologies that sup
 
 ---
 
-\<p align="center">
-&#x20; \<strong>Weatherly\</strong>
-&#x20; \<br />
-&#x20; Your Weather, Your World.
-&#x20; \<br />\<br />
-&#x20; Designed to make every forecast feel closer.
-\</p>
+**Weatherly — Your Weather, Your World.**
+
+*Designed to make every forecast feel closer.*
