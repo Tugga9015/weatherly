@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Weatherly</string>
+    <string name="title_activity_main">Weatherly</string>
+    <string name="package_name">com.aattechsolutions.weatherly</string>
+    <string name="custom_url_scheme">com.aattechsolutions.weatherly</string>
+</resources>
